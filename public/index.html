@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusAuth - Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body style="display: none;" id="dashboard-body">
+  <header class="dashboard-header">
+    <div class="nav-container">
+      <div class="nav-brand">NexusAuth</div>
+      <div class="nav-user">
+        <span id="user-name">Loading...</span>
+        <div class="avatar" id="user-avatar">?</div>
+        <button id="logout-btn" class="btn-outline">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-content">
+    <div id="alert-container"></div>
+    
+    <div class="card-header" style="text-align: left;">
+      <h2>Dashboard Overview</h2>
+      <p>Welcome back! Here's what's happening today.</p>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="stat-card">
+        <div class="stat-icon icon-blue">👤</div>
+        <div class="stat-value" id="role-display">User</div>
+        <div class="stat-label">Current Role</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon icon-purple">🔐</div>
+        <div class="stat-value">Active</div>
+        <div class="stat-label">Session Status</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon icon-green">✉️</div>
+        <div class="stat-value" id="email-display" style="font-size: 1.2rem; margin-top: 1rem; word-break: break-all;">loading@email.com</div>
+        <div class="stat-label">Registered Email</div>
+      </div>
+    </div>
+
+    <div id="admin-panel" class="admin-panel hidden">
+      <h3>Admin Privileges Unlocked</h3>
+      <p style="margin-top: 0.5rem; color: var(--text-muted);">You have access to this section because your account has administrator rights.</p>
+      <div style="margin-top: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+        <code id="admin-secret" style="color: #ef4444;">Fetching admin secrets...</code>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/utils.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
